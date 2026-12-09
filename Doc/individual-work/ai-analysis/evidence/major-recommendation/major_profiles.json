@@ -1,0 +1,68 @@
+{
+  "dataset_version": "0.1.0",
+  "checked_at": "2026-10-29",
+  "scope": "전국 대학의 동일 학과를 대표하지 않는 학과 유형별 탐색용 공통 프로필",
+  "provenance_note": "representative_courses는 고용24/워크넷 학과정보의 예시 과목명이다. signals와 weights는 이 프로젝트의 추천 실험을 위해 과목·학과 설명에서 사람이 해석해 부여한 분류이며 원자료의 필드가 아니다.",
+  "profiles": [
+    {
+      "id": "industrial_design", "name": "산업디자인학과", "family": "예체능",
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=1",
+      "representative_courses": ["디자인방법론", "공공시설물디자인", "제품디자인", "UX디자인", "제품기획론"],
+      "signals": {"user_research": 3, "visual_prototype": 2, "information_design": 2, "product_design": 3, "field_research": 1, "accessibility": 1}
+    },
+    {
+      "id": "urban_planning", "name": "도시계획학과", "family": "사회",
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=14",
+      "representative_courses": ["도시계획조사방법론", "GIS개론", "도시설계론", "교통계획론", "도시재생론"],
+      "signals": {"spatial_flow": 3, "field_research": 2, "data_mapping": 2, "community_problem": 1, "urban_policy": 2, "quantitative_analysis": 2}
+    },
+    {
+      "id": "interior_design", "name": "실내디자인학과", "family": "예체능",
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=4",
+      "representative_courses": ["주거환경조사법", "공간디자인스튜디오", "공간계획론", "공간기획프로젝트", "상업공간스튜디오"],
+      "signals": {"spatial_flow": 3, "visual_prototype": 2, "field_research": 2, "spatial_design": 3, "technical_drafting": 2, "accessibility": 1}
+    },
+    {
+      "id": "visual_design", "name": "시각디자인학과", "family": "예체능",
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=2",
+      "representative_courses": ["시각전달디자인", "정보디자인", "타이포그래피", "그래픽디자인", "웹디자인"],
+      "signals": {"information_design": 3, "visual_prototype": 2, "graphic_design": 3, "communication_design": 2, "data_mapping": 1, "user_research": 1}
+    },
+    {
+      "id": "geography", "name": "지리학과", "family": "사회",
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=14",
+      "representative_courses": ["지역분석법", "지도학", "지리통계 및 실습", "지리정보시스템(GIS)론", "환경지리학"],
+      "signals": {"data_mapping": 3, "field_research": 2, "community_problem": 1, "spatial_flow": 1, "quantitative_analysis": 2, "geographic_analysis": 3}
+    },
+    {
+      "id": "social_welfare", "name": "사회복지학과", "family": "사회",
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=10",
+      "representative_courses": ["사회복지조사방법론", "지역사회복지론", "장애인복지론", "사회복지정책론", "사회복지실천론"],
+      "signals": {"accessibility": 1, "user_research": 2, "community_problem": 1, "welfare_practice": 3, "social_policy": 3, "field_research": 1}
+    },
+    {
+      "id": "architecture", "name": "건축학과", "family": "공학",
+      "source_url": "https://work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=5&empCurtState2Id=1",
+      "representative_courses": ["건축설계", "주택계획", "건축프로그래밍", "건축환경계획", "도시와 환경"],
+      "signals": {"spatial_flow": 2, "visual_prototype": 1, "spatial_design": 3, "technical_drafting": 3, "building_systems": 3, "accessibility": 1}
+    },
+    {
+      "id": "environmental_engineering", "name": "환경공학 계열", "family": "공학",
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=5&empCurtState2Id=18",
+      "representative_courses": ["환경과학개론", "폐기물관리", "환경영향평가", "환경정책학", "수질환경공학"],
+      "signals": {"environmental_issue": 3, "field_research": 2, "community_problem": 1, "environmental_measurement": 3, "environmental_policy": 2}
+    },
+    {
+      "id": "business", "name": "경영학과", "family": "사회",
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=1",
+      "representative_courses": ["경영학원론", "마케팅", "소비자행동", "경영조사방법론", "서비스관리"],
+      "signals": {"user_research": 1, "business_analysis": 3, "marketing": 3, "quantitative_analysis": 2, "community_problem": 1}
+    },
+    {
+      "id": "computer_engineering", "name": "컴퓨터공학과", "family": "공학",
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=5&empCurtState2Id=22",
+      "representative_courses": ["프로그래밍언어", "자료구조", "소프트웨어공학", "데이터베이스시스템", "알고리즘"],
+      "signals": {"software_build": 4, "algorithmic_problem_solving": 3, "data_engineering": 3, "information_design": 1, "user_research": 1}
+    }
+  ]
+}
