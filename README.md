@@ -75,15 +75,17 @@ cp .env.example .env.local   # Supabase·OpenAI·커리어넷 키 입력
 | [중간발표자료](./Doc/2_2_OSSProj_04_REVERSE_중간발표자료.pdf) | PDF |
 | [중간발표 회의록](./Doc/2_3_OSSProj_04_REVERSE_회의록.pdf) | PDF |
 
+
 ### 📌 최종보고 및 결과물
 
 | 문서 | 형식 |
 | --- | --- |
-| [최종보고서](./Doc/3_1_OSSProj_04_REVERSE_최종보고서.pdf) | PDF |
-| [최종발표자료](./Doc/3_2_OSSProj_04_REVERSE_최종발표자료.pdf) | PDF |
-| [최종발표 기간 통합 회의록](./Doc/3_3_OSSProj_04_REVERSE_회의록.pdf) | PDF |
-| [제품 구성·배포·운영자료](./Doc/3_4_OSSProj_04_REVERSE_제품구성배포운영자료.pdf) | PDF |
-| [제품 시연 동영상](./Doc/3_5_OSSProj_04_REVERSE_시연동영상.mpeg) | MPEG |
+| [최종보고서](./Doc/3_1_OSSProj_04_REVERSE_최종보고서.pdf) | PDF |
+| [최종발표자료](./Doc/3_2_OSSProj_04_REVERSE_최종발표자료.pdf) | PDF |
+| [최종발표 기간 통합 회의록](./Doc/3_3_OSSProj_04_REVERSE_회의록.pdf) | PDF |
+| [제품 구성·배포·운영자료](./Doc/3_4_OSSProj_04_REVERSE_제품구성배포운영자료.pdf) | PDF |
+| [제품 시연 동영상](./Doc/3_5_OSSProj_04_REVERSE_시연동영상.mpeg) | MPEG |
+
 
 ### 📌 주요 결과물 바로가기
 
