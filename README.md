@@ -59,21 +59,22 @@ cp .env.example .env.local   # Supabase·OpenAI·커리어넷 키 입력
 
 프로젝트 수행 과정에서 작성한 계획서, 발표자료, 회의록 및 최종 결과물을 아래와 같이 정리했습니다. 모든 자료는 GitHub 저장소의 `Doc` 폴더에서 확인할 수 있습니다.
 
+
 ### 📌 수행계획 및 제안발표
 
 | 문서 | 형식 |
 | --- | --- |
-| [수행계획서](./Doc/1_1_OSSProj_04_REVERSE_수행계획서.pdf) | PDF |
-| [수행계획 발표자료](./Doc/1_2_OSSProj_04_REVERSE_수행계획발표자료.pdf) | PDF |
-| [제안발표 회의록](./Doc/1_3_OSSProj_04_REVERSE_회의록.pdf) | PDF |
+| [수행계획서](./Doc/1_1_OSSProj_04_REVERSE_수행계획서.pdf) | PDF |
+| [수행계획 발표자료](./Doc/1_2_OSSProj_04_REVERSE_수행계획발표자료.pdf) | PDF |
+| [제안발표 회의록](./Doc/1_3_OSSProj_04_REVERSE_회의록.pdf) | PDF |
 
 ### 📌 중간보고 및 발표
 
 | 문서 | 형식 |
 | --- | --- |
-| [중간보고서](./Doc/2_1_OSSProj_04_REVERSE_중간보고서.pdf) | PDF |
-| [중간발표자료](./Doc/2_2_OSSProj_04_REVERSE_중간발표자료.pdf) | PDF |
-| [중간발표 회의록](./Doc/2_3_OSSProj_04_REVERSE_회의록.pdf) | PDF |
+| [중간보고서](./Doc/2_1_OSSProj_04_REVERSE_중간보고서.pdf) | PDF |
+| [중간발표자료](./Doc/2_2_OSSProj_04_REVERSE_중간발표자료.pdf) | PDF |
+| [중간발표 회의록](./Doc/2_3_OSSProj_04_REVERSE_회의록.pdf) | PDF |
 
 
 ### 📌 최종보고 및 결과물
