@@ -9,6 +9,7 @@
 - `recommend.py`: 기록의 표현을 표준 신호로 정규화하고 학과 후보를 정렬하는 실행 코드
 - `results.json`: 경험이 확인된 p1·p2만 사용한 결과
 - `results_with_provisional_p3.json`: 확인 전 p3도 포함했을 때의 **미리보기** 결과
+- `raw_seoyun.txt`, `case_profiles.json`, `run_seoyun.py`, `seoyun_pipeline.json`: 별도의 **가상 학생 김서윤** 시퀀스 실험 입력·직무 프로필·실행 코드·출력. 실제 학생 기록이 아니다.
 
 ## 자료 출처와 가공 경계
 
@@ -46,11 +47,12 @@ coverage_index = 100 × 일치한 학과 신호 가중치의 합 ÷ 학과 신�
 
 ## 실행
 
-Python 3 표준 라이브러리만 사용한다. 이 환경에서는 Codex 번들 Python을 사용했다.
+Python 3 표준 라이브러리만 사용한다. 아래 명령은 이 폴더에서 실행한다.
 
 ```powershell
-& 'C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' '.\work\major-recommendation-demo\recommend.py' --output results.json
-& 'C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' '.\work\major-recommendation-demo\recommend.py' --include-unconfirmed --output results_with_provisional_p3.json
+python recommend.py --output results.json
+python recommend.py --include-unconfirmed --output results_with_provisional_p3.json
+python run_seoyun.py
 ```
 
 ## 이번 실행의 요약

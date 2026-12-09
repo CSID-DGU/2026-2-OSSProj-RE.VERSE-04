@@ -1,0 +1,39 @@
+{
+  "note": "중간 체크인 사례 실험을 위해 추가한 후보군과 자체 정의 직무 유형. 학과 과목은 연결된 공식 자료에서 가져왔고 signals/weights는 이 실험의 해석값이다. 직무 signals/weights는 공식 채용 요건이 아닌 실험용 가설이다.",
+  "additional_majors": [
+    {
+      "id": "data_science_statistics", "name": "데이터사이언스·통계학 계열", "family": "자연",
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=4&empCurtState2Id=13",
+      "representative_courses": ["통계수학", "표본조사론", "회귀분석", "데이터마이닝", "빅데이터프로그래밍 및 실습"],
+      "signals": {"quantitative_analysis": 3, "statistical_method": 3, "data_visualization": 2, "python_programming": 2, "data_modeling": 2, "machine_learning": 3}
+    },
+    {
+      "id": "management_information_systems", "name": "경영정보학과", "family": "사회",
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=1",
+      "representative_courses": ["경영정보학개론", "시스템분석 및 설계", "데이터베이스관리", "프로젝트관리", "빅데이터분석 및 응용"],
+      "signals": {"service_design": 3, "data_modeling": 3, "software_build": 2, "user_research": 1, "information_design": 1, "business_analysis": 3, "quantitative_analysis": 2}
+    }
+  ],
+  "job_types": [
+    {
+      "id": "recommendation_service_planning", "name": "추천 서비스 기획", "profile_status": "team_hypothesis",
+      "signals": {"recommendation_design": 4, "service_design": 3, "user_research": 2, "semantic_embedding": 2, "data_modeling": 2, "evaluation": 3}
+    },
+    {
+      "id": "data_analyst", "name": "데이터 분석", "profile_status": "team_hypothesis",
+      "signals": {"quantitative_analysis": 4, "statistical_method": 3, "data_visualization": 3, "python_programming": 2, "data_modeling": 1, "evaluation": 2}
+    },
+    {
+      "id": "ux_service_design", "name": "UX·서비스 디자인", "profile_status": "team_hypothesis",
+      "signals": {"user_research": 3, "ux_design": 3, "visual_prototype": 2, "information_design": 2, "service_design": 2, "usability_testing": 2}
+    },
+    {
+      "id": "geospatial_service", "name": "지도·공간정보 서비스", "profile_status": "team_hypothesis",
+      "signals": {"geographic_analysis": 4, "data_mapping": 3, "field_research": 2, "python_programming": 2, "information_design": 2, "evaluation": 2}
+    },
+    {
+      "id": "environmental_service", "name": "환경 서비스 기획", "profile_status": "team_hypothesis",
+      "signals": {"environmental_issue": 3, "field_research": 2, "service_design": 3, "survey_design": 2, "quantitative_analysis": 2, "operational_feasibility": 3}
+    }
+  ]
+}

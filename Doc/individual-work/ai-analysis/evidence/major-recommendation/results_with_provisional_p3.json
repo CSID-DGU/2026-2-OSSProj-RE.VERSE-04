@@ -1,0 +1,3197 @@
+{
+  "generated_at": "2026-10-29T14:21:16.579625+00:00",
+  "dataset_version": "0.1.0",
+  "mode": "including_unconfirmed_preview",
+  "method": "major-weighted signal coverage; keyword normalization; no embeddings",
+  "score_warning": "coverage_index는 예시 분류 태그의 일치율이다. 적성, 합격 가능성 또는 대학 입학 확률이 아니다.",
+  "excluded_project_ids": [],
+  "projects": [
+    {
+      "id": "p1",
+      "name": "상점 접근성 개선 프로젝트",
+      "confirmed": true,
+      "signals": [
+        {
+          "id": "accessibility",
+          "label": "접근성",
+          "evidence": [
+            {
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "출입구 턱"
+            },
+            {
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "접근성"
+            }
+          ]
+        },
+        {
+          "id": "user_research",
+          "label": "사용자 조사",
+          "evidence": [
+            {
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "인터뷰"
+            }
+          ]
+        },
+        {
+          "id": "field_research",
+          "label": "현장 조사",
+          "evidence": [
+            {
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "현장 조사"
+            }
+          ]
+        },
+        {
+          "id": "information_design",
+          "label": "정보 안내 설계",
+          "evidence": [
+            {
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "지도 시안"
+            },
+            {
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지도 시안"
+            }
+          ]
+        },
+        {
+          "id": "visual_prototype",
+          "label": "시각 시안",
+          "evidence": [
+            {
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "시안"
+            },
+            {
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "시안"
+            }
+          ]
+        },
+        {
+          "id": "community_problem",
+          "label": "지역 문제",
+          "evidence": [
+            {
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지역"
+            }
+          ]
+        },
+        {
+          "id": "data_mapping",
+          "label": "지도·위치 표시",
+          "evidence": [
+            {
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "지도"
+            },
+            {
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지도"
+            }
+          ]
+        }
+      ],
+      "top_majors": [
+        {
+          "major_id": "industrial_design",
+          "major_name": "산업디자인학과",
+          "coverage_index": 75.0,
+          "matched_weight": 9,
+          "total_weight": 12,
+          "matched_signals": [
+            {
+              "id": "user_research",
+              "label": "사용자 조사",
+              "major_weight": 3,
+              "evidence": [
+                {
+                  "source_id": "n1",
+                  "source_type": "student_record",
+                  "matched_phrase": "인터뷰"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "인터뷰"
+                }
+              ]
+            },
+            {
+              "id": "visual_prototype",
+              "label": "시각 시안",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n3",
+                  "source_type": "student_record",
+                  "matched_phrase": "시안"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "시안"
+                }
+              ]
+            },
+            {
+              "id": "information_design",
+              "label": "정보 안내 설계",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n3",
+                  "source_type": "student_record",
+                  "matched_phrase": "지도 시안"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "지도 시안"
+                }
+              ]
+            },
+            {
+              "id": "field_research",
+              "label": "현장 조사",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n3",
+                  "source_type": "student_record",
+                  "matched_phrase": "현장 조사"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "현장 조사"
+                }
+              ]
+            },
+            {
+              "id": "accessibility",
+              "label": "접근성",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n1",
+                  "source_type": "student_record",
+                  "matched_phrase": "출입구 턱"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "접근성"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "제품 설계"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=1"
+        },
+        {
+          "major_id": "visual_design",
+          "major_name": "시각디자인학과",
+          "coverage_index": 58.3,
+          "matched_weight": 7,
+          "total_weight": 12,
+          "matched_signals": [
+            {
+              "id": "information_design",
+              "label": "정보 안내 설계",
+              "major_weight": 3,
+              "evidence": [
+                {
+                  "source_id": "n3",
+                  "source_type": "student_record",
+                  "matched_phrase": "지도 시안"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "지도 시안"
+                }
+              ]
+            },
+            {
+              "id": "visual_prototype",
+              "label": "시각 시안",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n3",
+                  "source_type": "student_record",
+                  "matched_phrase": "시안"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "시안"
+                }
+              ]
+            },
+            {
+              "id": "data_mapping",
+              "label": "지도·위치 표시",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n3",
+                  "source_type": "student_record",
+                  "matched_phrase": "지도"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "지도"
+                }
+              ]
+            },
+            {
+              "id": "user_research",
+              "label": "사용자 조사",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n1",
+                  "source_type": "student_record",
+                  "matched_phrase": "인터뷰"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "인터뷰"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "그래픽 디자인",
+            "시각 전달 디자인"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=2"
+        },
+        {
+          "major_id": "geography",
+          "major_name": "지리학과",
+          "coverage_index": 50.0,
+          "matched_weight": 6,
+          "total_weight": 12,
+          "matched_signals": [
+            {
+              "id": "data_mapping",
+              "label": "지도·위치 표시",
+              "major_weight": 3,
+              "evidence": [
+                {
+                  "source_id": "n3",
+                  "source_type": "student_record",
+                  "matched_phrase": "지도"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "지도"
+                }
+              ]
+            },
+            {
+              "id": "field_research",
+              "label": "현장 조사",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n3",
+                  "source_type": "student_record",
+                  "matched_phrase": "현장 조사"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "현장 조사"
+                }
+              ]
+            },
+            {
+              "id": "community_problem",
+              "label": "지역 문제",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "지역"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "공간·동선 분석",
+            "정량 분석",
+            "지리 분석"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=14"
+        },
+        {
+          "major_id": "social_welfare",
+          "major_name": "사회복지학과",
+          "coverage_index": 45.5,
+          "matched_weight": 5,
+          "total_weight": 11,
+          "matched_signals": [
+            {
+              "id": "accessibility",
+              "label": "접근성",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n1",
+                  "source_type": "student_record",
+                  "matched_phrase": "출입구 턱"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "접근성"
+                }
+              ]
+            },
+            {
+              "id": "user_research",
+              "label": "사용자 조사",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n1",
+                  "source_type": "student_record",
+                  "matched_phrase": "인터뷰"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "인터뷰"
+                }
+              ]
+            },
+            {
+              "id": "community_problem",
+              "label": "지역 문제",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "지역"
+                }
+              ]
+            },
+            {
+              "id": "field_research",
+              "label": "현장 조사",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n3",
+                  "source_type": "student_record",
+                  "matched_phrase": "현장 조사"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "현장 조사"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "복지 실천",
+            "사회 정책"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=10"
+        },
+        {
+          "major_id": "urban_planning",
+          "major_name": "도시계획학과",
+          "coverage_index": 41.7,
+          "matched_weight": 5,
+          "total_weight": 12,
+          "matched_signals": [
+            {
+              "id": "field_research",
+              "label": "현장 조사",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n3",
+                  "source_type": "student_record",
+                  "matched_phrase": "현장 조사"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "현장 조사"
+                }
+              ]
+            },
+            {
+              "id": "data_mapping",
+              "label": "지도·위치 표시",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n3",
+                  "source_type": "student_record",
+                  "matched_phrase": "지도"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "지도"
+                }
+              ]
+            },
+            {
+              "id": "community_problem",
+              "label": "지역 문제",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "지역"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "공간·동선 분석",
+            "도시 정책",
+            "정량 분석"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=14"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "학교 공간 개선 프로젝트",
+      "confirmed": true,
+      "signals": [
+        {
+          "id": "accessibility",
+          "label": "접근성",
+          "evidence": [
+            {
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "이동 중 부딪히는"
+            },
+            {
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "접근성"
+            }
+          ]
+        },
+        {
+          "id": "user_research",
+          "label": "사용자 조사",
+          "evidence": [
+            {
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "사용자 경험"
+            }
+          ]
+        },
+        {
+          "id": "field_research",
+          "label": "현장 조사",
+          "evidence": [
+            {
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "관찰"
+            },
+            {
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "관찰"
+            }
+          ]
+        },
+        {
+          "id": "spatial_flow",
+          "label": "공간·동선 분석",
+          "evidence": [
+            {
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "복도"
+            },
+            {
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "혼잡 구간"
+            },
+            {
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "동선"
+            }
+          ]
+        },
+        {
+          "id": "information_design",
+          "label": "정보 안내 설계",
+          "evidence": [
+            {
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "안내 표시"
+            }
+          ]
+        },
+        {
+          "id": "visual_prototype",
+          "label": "시각 시안",
+          "evidence": [
+            {
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "안내 표시"
+            }
+          ]
+        }
+      ],
+      "top_majors": [
+        {
+          "major_id": "industrial_design",
+          "major_name": "산업디자인학과",
+          "coverage_index": 75.0,
+          "matched_weight": 9,
+          "total_weight": 12,
+          "matched_signals": [
+            {
+              "id": "user_research",
+              "label": "사용자 조사",
+              "major_weight": 3,
+              "evidence": [
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "사용자 경험"
+                }
+              ]
+            },
+            {
+              "id": "visual_prototype",
+              "label": "시각 시안",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n5",
+                  "source_type": "student_record",
+                  "matched_phrase": "안내 표시"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "안내 표시"
+                }
+              ]
+            },
+            {
+              "id": "information_design",
+              "label": "정보 안내 설계",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n5",
+                  "source_type": "student_record",
+                  "matched_phrase": "안내 표시"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "안내 표시"
+                }
+              ]
+            },
+            {
+              "id": "field_research",
+              "label": "현장 조사",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n4",
+                  "source_type": "student_record",
+                  "matched_phrase": "관찰"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "관찰"
+                }
+              ]
+            },
+            {
+              "id": "accessibility",
+              "label": "접근성",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n4",
+                  "source_type": "student_record",
+                  "matched_phrase": "이동 중 부딪히는"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "접근성"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "제품 설계"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=1"
+        },
+        {
+          "major_id": "interior_design",
+          "major_name": "실내디자인학과",
+          "coverage_index": 61.5,
+          "matched_weight": 8,
+          "total_weight": 13,
+          "matched_signals": [
+            {
+              "id": "spatial_flow",
+              "label": "공간·동선 분석",
+              "major_weight": 3,
+              "evidence": [
+                {
+                  "source_id": "n4",
+                  "source_type": "student_record",
+                  "matched_phrase": "복도"
+                },
+                {
+                  "source_id": "n5",
+                  "source_type": "student_record",
+                  "matched_phrase": "혼잡 구간"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "동선"
+                }
+              ]
+            },
+            {
+              "id": "visual_prototype",
+              "label": "시각 시안",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n5",
+                  "source_type": "student_record",
+                  "matched_phrase": "안내 표시"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "안내 표시"
+                }
+              ]
+            },
+            {
+              "id": "field_research",
+              "label": "현장 조사",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n4",
+                  "source_type": "student_record",
+                  "matched_phrase": "관찰"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "관찰"
+                }
+              ]
+            },
+            {
+              "id": "accessibility",
+              "label": "접근성",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n4",
+                  "source_type": "student_record",
+                  "matched_phrase": "이동 중 부딪히는"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "접근성"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "공간 설계",
+            "기술 도면"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=4"
+        },
+        {
+          "major_id": "visual_design",
+          "major_name": "시각디자인학과",
+          "coverage_index": 50.0,
+          "matched_weight": 6,
+          "total_weight": 12,
+          "matched_signals": [
+            {
+              "id": "information_design",
+              "label": "정보 안내 설계",
+              "major_weight": 3,
+              "evidence": [
+                {
+                  "source_id": "n5",
+                  "source_type": "student_record",
+                  "matched_phrase": "안내 표시"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "안내 표시"
+                }
+              ]
+            },
+            {
+              "id": "visual_prototype",
+              "label": "시각 시안",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n5",
+                  "source_type": "student_record",
+                  "matched_phrase": "안내 표시"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "안내 표시"
+                }
+              ]
+            },
+            {
+              "id": "user_research",
+              "label": "사용자 조사",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "사용자 경험"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "그래픽 디자인",
+            "시각 전달 디자인",
+            "지도·위치 표시"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=2"
+        },
+        {
+          "major_id": "urban_planning",
+          "major_name": "도시계획학과",
+          "coverage_index": 41.7,
+          "matched_weight": 5,
+          "total_weight": 12,
+          "matched_signals": [
+            {
+              "id": "spatial_flow",
+              "label": "공간·동선 분석",
+              "major_weight": 3,
+              "evidence": [
+                {
+                  "source_id": "n4",
+                  "source_type": "student_record",
+                  "matched_phrase": "복도"
+                },
+                {
+                  "source_id": "n5",
+                  "source_type": "student_record",
+                  "matched_phrase": "혼잡 구간"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "동선"
+                }
+              ]
+            },
+            {
+              "id": "field_research",
+              "label": "현장 조사",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n4",
+                  "source_type": "student_record",
+                  "matched_phrase": "관찰"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "관찰"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "지도·위치 표시",
+            "지역 문제",
+            "도시 정책",
+            "정량 분석"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=14"
+        },
+        {
+          "major_id": "social_welfare",
+          "major_name": "사회복지학과",
+          "coverage_index": 36.4,
+          "matched_weight": 4,
+          "total_weight": 11,
+          "matched_signals": [
+            {
+              "id": "accessibility",
+              "label": "접근성",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n4",
+                  "source_type": "student_record",
+                  "matched_phrase": "이동 중 부딪히는"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "접근성"
+                }
+              ]
+            },
+            {
+              "id": "user_research",
+              "label": "사용자 조사",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "사용자 경험"
+                }
+              ]
+            },
+            {
+              "id": "field_research",
+              "label": "현장 조사",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n4",
+                  "source_type": "student_record",
+                  "matched_phrase": "관찰"
+                },
+                {
+                  "source_id": "confirmed_experience",
+                  "source_type": "student_confirmed_summary",
+                  "matched_phrase": "관찰"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "지역 문제",
+            "복지 실천",
+            "사회 정책"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=10"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "지역 쓰레기 지도 만들기",
+      "confirmed": false,
+      "signals": [
+        {
+          "id": "field_research",
+          "label": "현장 조사",
+          "evidence": [
+            {
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "조사"
+            }
+          ]
+        },
+        {
+          "id": "information_design",
+          "label": "정보 안내 설계",
+          "evidence": [
+            {
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "지도에 표시"
+            }
+          ]
+        },
+        {
+          "id": "community_problem",
+          "label": "지역 문제",
+          "evidence": [
+            {
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "동네"
+            }
+          ]
+        },
+        {
+          "id": "environmental_issue",
+          "label": "환경 문제",
+          "evidence": [
+            {
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "쓰레기"
+            }
+          ]
+        },
+        {
+          "id": "data_mapping",
+          "label": "지도·위치 표시",
+          "evidence": [
+            {
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "위치"
+            }
+          ]
+        }
+      ],
+      "top_majors": [
+        {
+          "major_id": "environmental_engineering",
+          "major_name": "환경공학 계열",
+          "coverage_index": 54.5,
+          "matched_weight": 6,
+          "total_weight": 11,
+          "matched_signals": [
+            {
+              "id": "environmental_issue",
+              "label": "환경 문제",
+              "major_weight": 3,
+              "evidence": [
+                {
+                  "source_id": "n8",
+                  "source_type": "student_record",
+                  "matched_phrase": "쓰레기"
+                }
+              ]
+            },
+            {
+              "id": "field_research",
+              "label": "현장 조사",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n8",
+                  "source_type": "student_record",
+                  "matched_phrase": "조사"
+                }
+              ]
+            },
+            {
+              "id": "community_problem",
+              "label": "지역 문제",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n8",
+                  "source_type": "student_record",
+                  "matched_phrase": "동네"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "환경 측정",
+            "환경 정책"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=5&empCurtState2Id=18"
+        },
+        {
+          "major_id": "geography",
+          "major_name": "지리학과",
+          "coverage_index": 50.0,
+          "matched_weight": 6,
+          "total_weight": 12,
+          "matched_signals": [
+            {
+              "id": "data_mapping",
+              "label": "지도·위치 표시",
+              "major_weight": 3,
+              "evidence": [
+                {
+                  "source_id": "n8",
+                  "source_type": "student_record",
+                  "matched_phrase": "위치"
+                }
+              ]
+            },
+            {
+              "id": "field_research",
+              "label": "현장 조사",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n8",
+                  "source_type": "student_record",
+                  "matched_phrase": "조사"
+                }
+              ]
+            },
+            {
+              "id": "community_problem",
+              "label": "지역 문제",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n8",
+                  "source_type": "student_record",
+                  "matched_phrase": "동네"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "공간·동선 분석",
+            "정량 분석",
+            "지리 분석"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=14"
+        },
+        {
+          "major_id": "urban_planning",
+          "major_name": "도시계획학과",
+          "coverage_index": 41.7,
+          "matched_weight": 5,
+          "total_weight": 12,
+          "matched_signals": [
+            {
+              "id": "field_research",
+              "label": "현장 조사",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n8",
+                  "source_type": "student_record",
+                  "matched_phrase": "조사"
+                }
+              ]
+            },
+            {
+              "id": "data_mapping",
+              "label": "지도·위치 표시",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n8",
+                  "source_type": "student_record",
+                  "matched_phrase": "위치"
+                }
+              ]
+            },
+            {
+              "id": "community_problem",
+              "label": "지역 문제",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n8",
+                  "source_type": "student_record",
+                  "matched_phrase": "동네"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "공간·동선 분석",
+            "도시 정책",
+            "정량 분석"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=14"
+        },
+        {
+          "major_id": "visual_design",
+          "major_name": "시각디자인학과",
+          "coverage_index": 33.3,
+          "matched_weight": 4,
+          "total_weight": 12,
+          "matched_signals": [
+            {
+              "id": "information_design",
+              "label": "정보 안내 설계",
+              "major_weight": 3,
+              "evidence": [
+                {
+                  "source_id": "n8",
+                  "source_type": "student_record",
+                  "matched_phrase": "지도에 표시"
+                }
+              ]
+            },
+            {
+              "id": "data_mapping",
+              "label": "지도·위치 표시",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n8",
+                  "source_type": "student_record",
+                  "matched_phrase": "위치"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "시각 시안",
+            "그래픽 디자인",
+            "시각 전달 디자인",
+            "사용자 조사"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=2"
+        },
+        {
+          "major_id": "industrial_design",
+          "major_name": "산업디자인학과",
+          "coverage_index": 25.0,
+          "matched_weight": 3,
+          "total_weight": 12,
+          "matched_signals": [
+            {
+              "id": "information_design",
+              "label": "정보 안내 설계",
+              "major_weight": 2,
+              "evidence": [
+                {
+                  "source_id": "n8",
+                  "source_type": "student_record",
+                  "matched_phrase": "지도에 표시"
+                }
+              ]
+            },
+            {
+              "id": "field_research",
+              "label": "현장 조사",
+              "major_weight": 1,
+              "evidence": [
+                {
+                  "source_id": "n8",
+                  "source_type": "student_record",
+                  "matched_phrase": "조사"
+                }
+              ]
+            }
+          ],
+          "not_yet_evidenced": [
+            "사용자 조사",
+            "시각 시안",
+            "제품 설계",
+            "접근성"
+          ],
+          "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=1"
+        }
+      ]
+    }
+  ],
+  "portfolio_top_majors": [
+    {
+      "major_id": "industrial_design",
+      "major_name": "산업디자인학과",
+      "coverage_index": 75.0,
+      "matched_weight": 9,
+      "total_weight": 12,
+      "matched_signals": [
+        {
+          "id": "user_research",
+          "label": "사용자 조사",
+          "major_weight": 3,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "사용자 경험"
+            }
+          ]
+        },
+        {
+          "id": "visual_prototype",
+          "label": "시각 시안",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "시안"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "시안"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "안내 표시"
+            }
+          ]
+        },
+        {
+          "id": "information_design",
+          "label": "정보 안내 설계",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "지도 시안"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지도 시안"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "지도에 표시"
+            }
+          ]
+        },
+        {
+          "id": "field_research",
+          "label": "현장 조사",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "조사"
+            }
+          ]
+        },
+        {
+          "id": "accessibility",
+          "label": "접근성",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "출입구 턱"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "접근성"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "이동 중 부딪히는"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "접근성"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "제품 설계"
+      ],
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=1"
+    },
+    {
+      "major_id": "urban_planning",
+      "major_name": "도시계획학과",
+      "coverage_index": 66.7,
+      "matched_weight": 8,
+      "total_weight": 12,
+      "matched_signals": [
+        {
+          "id": "spatial_flow",
+          "label": "공간·동선 분석",
+          "major_weight": 3,
+          "evidence": [
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "복도"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "혼잡 구간"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "동선"
+            }
+          ]
+        },
+        {
+          "id": "field_research",
+          "label": "현장 조사",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "조사"
+            }
+          ]
+        },
+        {
+          "id": "data_mapping",
+          "label": "지도·위치 표시",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "지도"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지도"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "위치"
+            }
+          ]
+        },
+        {
+          "id": "community_problem",
+          "label": "지역 문제",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지역"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "동네"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "도시 정책",
+        "정량 분석"
+      ],
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=14"
+    },
+    {
+      "major_id": "interior_design",
+      "major_name": "실내디자인학과",
+      "coverage_index": 61.5,
+      "matched_weight": 8,
+      "total_weight": 13,
+      "matched_signals": [
+        {
+          "id": "spatial_flow",
+          "label": "공간·동선 분석",
+          "major_weight": 3,
+          "evidence": [
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "복도"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "혼잡 구간"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "동선"
+            }
+          ]
+        },
+        {
+          "id": "visual_prototype",
+          "label": "시각 시안",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "시안"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "시안"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "안내 표시"
+            }
+          ]
+        },
+        {
+          "id": "field_research",
+          "label": "현장 조사",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "조사"
+            }
+          ]
+        },
+        {
+          "id": "accessibility",
+          "label": "접근성",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "출입구 턱"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "접근성"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "이동 중 부딪히는"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "접근성"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "공간 설계",
+        "기술 도면"
+      ],
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=4"
+    },
+    {
+      "major_id": "visual_design",
+      "major_name": "시각디자인학과",
+      "coverage_index": 58.3,
+      "matched_weight": 7,
+      "total_weight": 12,
+      "matched_signals": [
+        {
+          "id": "information_design",
+          "label": "정보 안내 설계",
+          "major_weight": 3,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "지도 시안"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지도 시안"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "지도에 표시"
+            }
+          ]
+        },
+        {
+          "id": "visual_prototype",
+          "label": "시각 시안",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "시안"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "시안"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "안내 표시"
+            }
+          ]
+        },
+        {
+          "id": "data_mapping",
+          "label": "지도·위치 표시",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "지도"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지도"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "위치"
+            }
+          ]
+        },
+        {
+          "id": "user_research",
+          "label": "사용자 조사",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "사용자 경험"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "그래픽 디자인",
+        "시각 전달 디자인"
+      ],
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=2"
+    },
+    {
+      "major_id": "geography",
+      "major_name": "지리학과",
+      "coverage_index": 58.3,
+      "matched_weight": 7,
+      "total_weight": 12,
+      "matched_signals": [
+        {
+          "id": "data_mapping",
+          "label": "지도·위치 표시",
+          "major_weight": 3,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "지도"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지도"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "위치"
+            }
+          ]
+        },
+        {
+          "id": "field_research",
+          "label": "현장 조사",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "조사"
+            }
+          ]
+        },
+        {
+          "id": "community_problem",
+          "label": "지역 문제",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지역"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "동네"
+            }
+          ]
+        },
+        {
+          "id": "spatial_flow",
+          "label": "공간·동선 분석",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "복도"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "혼잡 구간"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "동선"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "정량 분석",
+        "지리 분석"
+      ],
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=14"
+    }
+  ],
+  "portfolio_all_majors": [
+    {
+      "major_id": "industrial_design",
+      "major_name": "산업디자인학과",
+      "coverage_index": 75.0,
+      "matched_weight": 9,
+      "total_weight": 12,
+      "matched_signals": [
+        {
+          "id": "user_research",
+          "label": "사용자 조사",
+          "major_weight": 3,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "사용자 경험"
+            }
+          ]
+        },
+        {
+          "id": "visual_prototype",
+          "label": "시각 시안",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "시안"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "시안"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "안내 표시"
+            }
+          ]
+        },
+        {
+          "id": "information_design",
+          "label": "정보 안내 설계",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "지도 시안"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지도 시안"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "지도에 표시"
+            }
+          ]
+        },
+        {
+          "id": "field_research",
+          "label": "현장 조사",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "조사"
+            }
+          ]
+        },
+        {
+          "id": "accessibility",
+          "label": "접근성",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "출입구 턱"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "접근성"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "이동 중 부딪히는"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "접근성"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "제품 설계"
+      ],
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=1"
+    },
+    {
+      "major_id": "urban_planning",
+      "major_name": "도시계획학과",
+      "coverage_index": 66.7,
+      "matched_weight": 8,
+      "total_weight": 12,
+      "matched_signals": [
+        {
+          "id": "spatial_flow",
+          "label": "공간·동선 분석",
+          "major_weight": 3,
+          "evidence": [
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "복도"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "혼잡 구간"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "동선"
+            }
+          ]
+        },
+        {
+          "id": "field_research",
+          "label": "현장 조사",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "조사"
+            }
+          ]
+        },
+        {
+          "id": "data_mapping",
+          "label": "지도·위치 표시",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "지도"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지도"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "위치"
+            }
+          ]
+        },
+        {
+          "id": "community_problem",
+          "label": "지역 문제",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지역"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "동네"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "도시 정책",
+        "정량 분석"
+      ],
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=14"
+    },
+    {
+      "major_id": "interior_design",
+      "major_name": "실내디자인학과",
+      "coverage_index": 61.5,
+      "matched_weight": 8,
+      "total_weight": 13,
+      "matched_signals": [
+        {
+          "id": "spatial_flow",
+          "label": "공간·동선 분석",
+          "major_weight": 3,
+          "evidence": [
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "복도"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "혼잡 구간"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "동선"
+            }
+          ]
+        },
+        {
+          "id": "visual_prototype",
+          "label": "시각 시안",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "시안"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "시안"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "안내 표시"
+            }
+          ]
+        },
+        {
+          "id": "field_research",
+          "label": "현장 조사",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "조사"
+            }
+          ]
+        },
+        {
+          "id": "accessibility",
+          "label": "접근성",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "출입구 턱"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "접근성"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "이동 중 부딪히는"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "접근성"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "공간 설계",
+        "기술 도면"
+      ],
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=4"
+    },
+    {
+      "major_id": "visual_design",
+      "major_name": "시각디자인학과",
+      "coverage_index": 58.3,
+      "matched_weight": 7,
+      "total_weight": 12,
+      "matched_signals": [
+        {
+          "id": "information_design",
+          "label": "정보 안내 설계",
+          "major_weight": 3,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "지도 시안"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지도 시안"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "지도에 표시"
+            }
+          ]
+        },
+        {
+          "id": "visual_prototype",
+          "label": "시각 시안",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "시안"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "시안"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "안내 표시"
+            }
+          ]
+        },
+        {
+          "id": "data_mapping",
+          "label": "지도·위치 표시",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "지도"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지도"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "위치"
+            }
+          ]
+        },
+        {
+          "id": "user_research",
+          "label": "사용자 조사",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "사용자 경험"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "그래픽 디자인",
+        "시각 전달 디자인"
+      ],
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=7&empCurtState2Id=2"
+    },
+    {
+      "major_id": "geography",
+      "major_name": "지리학과",
+      "coverage_index": 58.3,
+      "matched_weight": 7,
+      "total_weight": 12,
+      "matched_signals": [
+        {
+          "id": "data_mapping",
+          "label": "지도·위치 표시",
+          "major_weight": 3,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "지도"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지도"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "위치"
+            }
+          ]
+        },
+        {
+          "id": "field_research",
+          "label": "현장 조사",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "조사"
+            }
+          ]
+        },
+        {
+          "id": "community_problem",
+          "label": "지역 문제",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지역"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "동네"
+            }
+          ]
+        },
+        {
+          "id": "spatial_flow",
+          "label": "공간·동선 분석",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "복도"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "혼잡 구간"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "동선"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "정량 분석",
+        "지리 분석"
+      ],
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=14"
+    },
+    {
+      "major_id": "environmental_engineering",
+      "major_name": "환경공학 계열",
+      "coverage_index": 54.5,
+      "matched_weight": 6,
+      "total_weight": 11,
+      "matched_signals": [
+        {
+          "id": "environmental_issue",
+          "label": "환경 문제",
+          "major_weight": 3,
+          "evidence": [
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "쓰레기"
+            }
+          ]
+        },
+        {
+          "id": "field_research",
+          "label": "현장 조사",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "조사"
+            }
+          ]
+        },
+        {
+          "id": "community_problem",
+          "label": "지역 문제",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지역"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "동네"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "환경 측정",
+        "환경 정책"
+      ],
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=5&empCurtState2Id=18"
+    },
+    {
+      "major_id": "social_welfare",
+      "major_name": "사회복지학과",
+      "coverage_index": 45.5,
+      "matched_weight": 5,
+      "total_weight": 11,
+      "matched_signals": [
+        {
+          "id": "accessibility",
+          "label": "접근성",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "출입구 턱"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "접근성"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "이동 중 부딪히는"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "접근성"
+            }
+          ]
+        },
+        {
+          "id": "user_research",
+          "label": "사용자 조사",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "사용자 경험"
+            }
+          ]
+        },
+        {
+          "id": "community_problem",
+          "label": "지역 문제",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지역"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "동네"
+            }
+          ]
+        },
+        {
+          "id": "field_research",
+          "label": "현장 조사",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "현장 조사"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "관찰"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "조사"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "복지 실천",
+        "사회 정책"
+      ],
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=10"
+    },
+    {
+      "major_id": "architecture",
+      "major_name": "건축학과",
+      "coverage_index": 30.8,
+      "matched_weight": 4,
+      "total_weight": 13,
+      "matched_signals": [
+        {
+          "id": "spatial_flow",
+          "label": "공간·동선 분석",
+          "major_weight": 2,
+          "evidence": [
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "복도"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "혼잡 구간"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "동선"
+            }
+          ]
+        },
+        {
+          "id": "visual_prototype",
+          "label": "시각 시안",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "시안"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "시안"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "안내 표시"
+            }
+          ]
+        },
+        {
+          "id": "accessibility",
+          "label": "접근성",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "출입구 턱"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "접근성"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n4",
+              "source_type": "student_record",
+              "matched_phrase": "이동 중 부딪히는"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "접근성"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "공간 설계",
+        "기술 도면",
+        "건축 구조·설비"
+      ],
+      "source_url": "https://work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=5&empCurtState2Id=1"
+    },
+    {
+      "major_id": "business",
+      "major_name": "경영학과",
+      "coverage_index": 20.0,
+      "matched_weight": 2,
+      "total_weight": 10,
+      "matched_signals": [
+        {
+          "id": "user_research",
+          "label": "사용자 조사",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "사용자 경험"
+            }
+          ]
+        },
+        {
+          "id": "community_problem",
+          "label": "지역 문제",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지역"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "동네"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "경영 분석",
+        "마케팅",
+        "정량 분석"
+      ],
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=2&empCurtState2Id=1"
+    },
+    {
+      "major_id": "computer_engineering",
+      "major_name": "컴퓨터공학과",
+      "coverage_index": 16.7,
+      "matched_weight": 2,
+      "total_weight": 12,
+      "matched_signals": [
+        {
+          "id": "information_design",
+          "label": "정보 안내 설계",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n3",
+              "source_type": "student_record",
+              "matched_phrase": "지도 시안"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "지도 시안"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "n5",
+              "source_type": "student_record",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "안내 표시"
+            },
+            {
+              "project_id": "p3",
+              "source_id": "n8",
+              "source_type": "student_record",
+              "matched_phrase": "지도에 표시"
+            }
+          ]
+        },
+        {
+          "id": "user_research",
+          "label": "사용자 조사",
+          "major_weight": 1,
+          "evidence": [
+            {
+              "project_id": "p1",
+              "source_id": "n1",
+              "source_type": "student_record",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "project_id": "p1",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "인터뷰"
+            },
+            {
+              "project_id": "p2",
+              "source_id": "confirmed_experience",
+              "source_type": "student_confirmed_summary",
+              "matched_phrase": "사용자 경험"
+            }
+          ]
+        }
+      ],
+      "not_yet_evidenced": [
+        "소프트웨어 제작",
+        "알고리즘 설계",
+        "데이터 엔지니어링"
+      ],
+      "source_url": "https://www.work.go.kr/consltJobCarpa/srch/schdpt/schdptSrchDtl02.do?empCurtState1Id=5&empCurtState2Id=22"
+    }
+  ],
+  "graph_edges": [
+    {
+      "source": "p1",
+      "target": "industrial_design",
+      "type": "project_supports_major_candidate",
+      "coverage_index": 75.0,
+      "evidence_note_ids": [
+        "n1",
+        "n3"
+      ]
+    },
+    {
+      "source": "p1",
+      "target": "visual_design",
+      "type": "project_supports_major_candidate",
+      "coverage_index": 58.3,
+      "evidence_note_ids": [
+        "n1",
+        "n3"
+      ]
+    },
+    {
+      "source": "p1",
+      "target": "geography",
+      "type": "project_supports_major_candidate",
+      "coverage_index": 50.0,
+      "evidence_note_ids": [
+        "n3"
+      ]
+    },
+    {
+      "source": "p1",
+      "target": "urban_planning",
+      "type": "project_supports_major_candidate",
+      "coverage_index": 41.7,
+      "evidence_note_ids": [
+        "n3"
+      ]
+    },
+    {
+      "source": "p2",
+      "target": "industrial_design",
+      "type": "project_supports_major_candidate",
+      "coverage_index": 75.0,
+      "evidence_note_ids": [
+        "n4",
+        "n5"
+      ]
+    },
+    {
+      "source": "p2",
+      "target": "interior_design",
+      "type": "project_supports_major_candidate",
+      "coverage_index": 61.5,
+      "evidence_note_ids": [
+        "n4",
+        "n5"
+      ]
+    },
+    {
+      "source": "p2",
+      "target": "visual_design",
+      "type": "project_supports_major_candidate",
+      "coverage_index": 50.0,
+      "evidence_note_ids": [
+        "n5"
+      ]
+    },
+    {
+      "source": "p2",
+      "target": "urban_planning",
+      "type": "project_supports_major_candidate",
+      "coverage_index": 41.7,
+      "evidence_note_ids": [
+        "n4",
+        "n5"
+      ]
+    },
+    {
+      "source": "p3",
+      "target": "geography",
+      "type": "project_supports_major_candidate",
+      "coverage_index": 50.0,
+      "evidence_note_ids": [
+        "n8"
+      ]
+    },
+    {
+      "source": "p3",
+      "target": "urban_planning",
+      "type": "project_supports_major_candidate",
+      "coverage_index": 41.7,
+      "evidence_note_ids": [
+        "n8"
+      ]
+    },
+    {
+      "source": "p3",
+      "target": "visual_design",
+      "type": "project_supports_major_candidate",
+      "coverage_index": 33.3,
+      "evidence_note_ids": [
+        "n8"
+      ]
+    },
+    {
+      "source": "p3",
+      "target": "industrial_design",
+      "type": "project_supports_major_candidate",
+      "coverage_index": 25.0,
+      "evidence_note_ids": [
+        "n8"
+      ]
+    }
+  ]
+}
